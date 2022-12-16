@@ -11,3 +11,4 @@ I will try my best to be as in depth as possible; I want this wiki to be useful 
 
 WARNING: you will need to be quite familiar with .json files and their structure to understand this wiki!
 
+Ready to start exploring? [Click here!](https://github.com/TeleKiwi/sb3-file-format-docs/wiki/Root)
