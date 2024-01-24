@@ -45,12 +45,12 @@ The value the monitor reports.
 #### width
 Type: number
 
-Currently unknown: may have been a scrapped feature. Only present on variable/list monitors, and defaults to 0.
+The exact width of the monitor. Only present on variable/list monitors, and defaults to 0.
 
 #### height
 Type: number
 
-Currently unknown: may have been a scrapped feature. Only present on variable/list monitors, and defaults to 0.
+The exact height of the monitor. Only present on variable/list monitors, and defaults to 0.
 
 #### x
 Type: number
